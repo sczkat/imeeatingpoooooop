@@ -21,9 +21,9 @@ info / info
 
 <br>
 <br>
-txt txt txt
-<br>
-<br>
 <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/64264329-abd4-49ff-818f-c7bd420a4782" />
+<br>
+<br>
+txt txt txt
 <br>
 <br>
