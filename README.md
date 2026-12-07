@@ -16,7 +16,7 @@ c*h freely no need to ask  :-)
 straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
 <br>
 <br>
-<img width="550" src="https://github.com/user-attachments/assets/7fb42ac1-de7d-483c-9de5-0bfd0f1b6eb6" />
+<img width="580" src="https://github.com/user-attachments/assets/7fb42ac1-de7d-483c-9de5-0bfd0f1b6eb6" />
 
 
 <br>
