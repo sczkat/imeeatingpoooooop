@@ -28,7 +28,7 @@ straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
 𝐘𝐨𝐮 𝐠𝐨𝐭𝐭𝐚 𝐤𝐞𝐞𝐩 𝐦𝐨𝐯𝐢𝐧𝐠 𝐟𝐨𝐫𝐰𝐚𝐫𝐝." ,
 <br>
 <br>
-<img width="30" height="30" alt="68747470733a2f2f66696c652e67617264656e2f61686d68747435353646537757414b412f74756d626c725f35306231623531313232666266303762303139393562633732303738646232665f37313332323132375f37352e77656270" src="https://github.com/user-attachments/assets/26af4ef0-f33a-454b-817d-86f661edd56f" />
+<img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/64264329-abd4-49ff-818f-c7bd420a4782" />
 <br>
 <br>
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=q37rkcovd02nha9ny4hisgp35&theme=spotify&count=1&width=370&radius=12&header=0&time=0&logo=0&now_playing=0&profile=off&bg_color=f0f0f0&text_color=7a6666)
