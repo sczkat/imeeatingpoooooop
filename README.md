@@ -15,7 +15,8 @@ c*h freely no need to ask  :-)
 straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
 <br>
 <br>
-<img width="336" height="336" alt="image_2026-09-02_205949355" src="https://github.com/user-attachments/assets/89ff399a-f416-4417-b771-5d4542472e4f" />
+<img width="336" height="336" alt="Untitled115_20261206233607" src="https://github.com/user-attachments/assets/0564a1c8-08be-4b10-8923-7a9ad59b86cd" />
+
 <br>
 <br>
 ' "𝐈𝐭'𝐬 𝐨𝐤𝐚𝐲 𝐭𝐨 𝐛𝐞 𝐚𝐟𝐫𝐚𝐢𝐝, 𝐲𝐨𝐮 𝐤𝐧𝐨𝐰.
