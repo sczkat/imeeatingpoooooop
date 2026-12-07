@@ -11,9 +11,9 @@
 <br>
 
 ‎<br>
-c*h freely no need to ask  :-)
+info  :-)
 <br>
-straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
+info / info
 <br>
 <br>
 <img width="580" src="https://github.com/user-attachments/assets/7fb42ac1-de7d-483c-9de5-0bfd0f1b6eb6" />
@@ -21,11 +21,7 @@ straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
 
 <br>
 <br>
-' "𝐈𝐭'𝐬 𝐨𝐤𝐚𝐲 𝐭𝐨 𝐛𝐞 𝐚𝐟𝐫𝐚𝐢𝐝, 𝐲𝐨𝐮 𝐤𝐧𝐨𝐰.
-<br>
-𝐁𝐮𝐭 𝐲𝐨𝐮 𝐜𝐚𝐧'𝐭 𝐫𝐮𝐧. 
-<br>
-𝐘𝐨𝐮 𝐠𝐨𝐭𝐭𝐚 𝐤𝐞𝐞𝐩 𝐦𝐨𝐯𝐢𝐧𝐠 𝐟𝐨𝐫𝐰𝐚𝐫𝐝." ,
+txt txt txt
 <br>
 <br>
 <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/64264329-abd4-49ff-818f-c7bd420a4782" />
