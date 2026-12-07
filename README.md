@@ -1,9 +1,10 @@
 <div align="center">
 
 
-<img width="99" height="56" alt="tumblr_4e6d2958492a11c32dcdf5837e90ac80_5f77457b_100" src="https://github.com/user-attachments/assets/080217e2-cdd5-4691-8294-9541f32ccad5" />
-<img width="99" height="56" alt="tumblr_0ca1482cd922a05b8fac909e213510b7_96846d88_100" src="https://github.com/user-attachments/assets/fc261a2b-d914-444a-87b3-b78e65657a25" />
-<img width="99" height="56" alt="tumblr_1198181209ce125e894ddc15db645992_6e1cacbe_100" src="https://github.com/user-attachments/assets/3fe9a50b-8b08-4a7a-95e4-fb88aaa4fe3b" />
+<img width="99" height="55" alt="Untitled115_20261206234433" src="https://github.com/user-attachments/assets/d03e7b98-e8e2-46cf-b2e3-a8f4894c16d5" />
+<img width="99" height="55" alt="Untitled115_20261206234420" src="https://github.com/user-attachments/assets/cb26f49e-17cf-42cf-8629-4c54a1470110" />
+<img width="99" height="55" alt="Untitled115_20261206234402" src="https://github.com/user-attachments/assets/02f84531-92d1-4666-a959-e474b2158678" />
+
 
 
 
@@ -15,7 +16,8 @@ c*h freely no need to ask  :-)
 straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
 <br>
 <br>
-<img width="654" height="287" alt="Untitled115_20261206233607" src="https://github.com/user-attachments/assets/2c88ceb5-477b-41c6-9d53-36a432ad4429" />
+<img width="654" height="287" alt="Untitled115_20261206233959" src="https://github.com/user-attachments/assets/7fb42ac1-de7d-483c-9de5-0bfd0f1b6eb6" />
+
 
 <br>
 <br>
