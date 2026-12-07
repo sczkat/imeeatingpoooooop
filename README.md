@@ -1,1 +1,32 @@
-# imeeatingpoooooop
+<div align="center">
+
+
+<img width="99" height="56" alt="tumblr_4e6d2958492a11c32dcdf5837e90ac80_5f77457b_100" src="https://github.com/user-attachments/assets/080217e2-cdd5-4691-8294-9541f32ccad5" />
+<img width="99" height="56" alt="tumblr_0ca1482cd922a05b8fac909e213510b7_96846d88_100" src="https://github.com/user-attachments/assets/fc261a2b-d914-444a-87b3-b78e65657a25" />
+<img width="99" height="56" alt="tumblr_1198181209ce125e894ddc15db645992_6e1cacbe_100" src="https://github.com/user-attachments/assets/3fe9a50b-8b08-4a7a-95e4-fb88aaa4fe3b" />
+
+
+
+<br>
+
+‎<br>
+c*h freely no need to ask  :-)
+<br>
+straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
+<br>
+<br>
+<img width="336" height="336" alt="image_2026-09-02_205949355" src="https://github.com/user-attachments/assets/89ff399a-f416-4417-b771-5d4542472e4f" />
+<br>
+<br>
+' "𝐈𝐭'𝐬 𝐨𝐤𝐚𝐲 𝐭𝐨 𝐛𝐞 𝐚𝐟𝐫𝐚𝐢𝐝, 𝐲𝐨𝐮 𝐤𝐧𝐨𝐰.
+<br>
+𝐁𝐮𝐭 𝐲𝐨𝐮 𝐜𝐚𝐧'𝐭 𝐫𝐮𝐧. 
+<br>
+𝐘𝐨𝐮 𝐠𝐨𝐭𝐭𝐚 𝐤𝐞𝐞𝐩 𝐦𝐨𝐯𝐢𝐧𝐠 𝐟𝐨𝐫𝐰𝐚𝐫𝐝." ,
+<br>
+<br>
+<img width="30" height="30" alt="68747470733a2f2f66696c652e67617264656e2f61686d68747435353646537757414b412f74756d626c725f35306231623531313232666266303762303139393562633732303738646232665f37313332323132375f37352e77656270" src="https://github.com/user-attachments/assets/26af4ef0-f33a-454b-817d-86f661edd56f" />
+<br>
+<br>
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=q37rkcovd02nha9ny4hisgp35&theme=spotify&count=1&width=370&radius=12&header=0&time=0&logo=0&now_playing=0&profile=off&bg_color=f0f0f0&text_color=7a6666)
+</div>
