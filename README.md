@@ -31,5 +31,3 @@ straw | [pronouns](https://en.pronouns.page/@sickmofo) (wip ok)
 <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/64264329-abd4-49ff-818f-c7bd420a4782" />
 <br>
 <br>
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=q37rkcovd02nha9ny4hisgp35&theme=spotify&count=1&width=370&radius=12&header=0&time=0&logo=0&now_playing=0&profile=off&bg_color=f0f0f0&text_color=7a6666)
-</div>
