@@ -27,4 +27,7 @@ info / info
 txt txt txt
 <br>
 <br>
+<img width="75" height="18" alt="sweet_candy_button" src="https://github.com/user-attachments/assets/51b7ff7b-1fe0-4c8c-b960-1cdcb6800443" />
+<br>
+<br>
 here
